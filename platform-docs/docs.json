@@ -1,0 +1,166 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Rengad Platform Docs",
+  "colors": {
+    "primary": "#000000",
+    "light": "#FFFFFF",
+    "dark": "#000000"
+  },
+  "favicon": "/favicon.svg",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Guides",
+        "icon": {
+          "library": "fontawesome",
+          "name": "book",
+          "style": "duotone"
+        },
+        "groups": [
+          {
+            "group": "Landing",
+            "pages": [
+              "/guides/landing/index",
+              "/guides/landing/jumpstart",
+              "/guides/landing/guides-index"
+            ]
+          },
+          {
+            "group": "Tools",
+            "pages": ["/guides/tools/how-can-i-use-contextual-menu"]
+          }
+        ]
+      },
+      {
+        "tab": "Knowledge Base",
+        "icon": {
+          "library": "fontawesome",
+          "name": "books",
+          "style": "duotone"
+        },
+        "groups": [
+          {
+            "group": "Landing",
+            "pages": ["api-reference/introduction"]
+          }
+        ]
+      }
+    ],
+    "global": {
+      "anchors": [
+        {
+          "anchor": "Support",
+          "href": "https://support.rengad.com",
+          "icon": {
+            "library": "fontawesome",
+            "name": "circle-info",
+            "style": "duotone"
+          }
+        },
+        {
+          "anchor": "Developer Docs",
+          "href": "https://developer.rengad.com",
+          "icon": {
+            "library": "fontawesome",
+            "name": "rectangle-terminal",
+            "style": "duotone"
+          }
+        },
+        {
+          "anchor": "Home",
+          "href": "https://rengad.com",
+          "icon": {
+            "library": "fontawesome",
+            "name": "helicopter-symbol",
+            "style": "duotone"
+          }
+        }
+      ]
+    }
+  },
+  "styling": {
+    "eyebrows": "breadcrumbs",
+    "codeblocks": "system",
+    "latex": true
+  },
+  "interaction": {
+    "drilldown": false
+  },
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg"
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "Email Us",
+        "href": "mailto:hi@rengad.com",
+        "icon": {
+          "library": "fontawesome",
+          "name": "hand-wave",
+          "style": "duotone"
+        }
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Open Workplace",
+      "href": "https://app.rengad.com?utm_source=docs&utm_medium=navbar&utm_campaign=docs_navbar_button"
+    }
+  },
+  "contextual": {
+    "options": [
+      "copy",
+      "view",
+      "chatgpt",
+      "perplexity",
+      "claude",
+      "mcp",
+      "cursor",
+      "vscode"
+    ]
+  },
+  "errors": {
+    "404": {
+      "title": "Couldn't find that page!",
+      "description": "Sorry, the page you are looking for does not exist.",
+      "redirect": false
+    }
+  },
+  "search": {
+    "prompt": "How would I configure permissions?"
+  },
+  "seo": {
+    "indexing": "all",
+    "metatags": {
+      "canonical": "https://docs.rengad.com/",
+      "robots": "index, follow",
+      "charset": "UTF-8",
+      "viewport": "width=device-width, initial-scale=1.0",
+      "author": "Rengad",
+      "keywords": "Rengad, Documentation, Platform Documentation, Guides, Knowledge Base, Usage",
+      "description": "Rengad Platform Documentation - Comprehensive guides and references to help you integrate and utilize Rengad's powerful services effectively.",
+      "format-detection": "telephone=no",
+      "referrer": "origin",
+      "category": "Technology",
+      "target": "all",
+      "HandheldFriendly": "True",
+      "coverage": "Worldwide",
+      "distribution": "global",
+      "reply-to": "support@rengad.com",
+      "rating": "General",
+      "revisit-after": "7 days",
+      "og:title": "Rengad Service Documentation",
+      "og:description": "Rengad Platform Documentation.",
+      "refresh": "30",
+      "color-scheme": "light dark",
+      "google-site-verification": "...",
+      "language": "en-US",
+      "copyright": "2025 Rengad"
+    }
+  },
+  "metadata": {
+    "timestamp": true
+  }
+}
